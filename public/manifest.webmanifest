@@ -1,0 +1,22 @@
+
+{
+  "id": "/",
+  "name": "Luz e Forma",
+  "short_name": "Luz e Forma",
+  "description": "Aplicação oficial da Luz e Forma — Cuamba, Niassa.",
+  "lang": "pt-MZ",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#faf9f6",
+  "theme_color": "#202119",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
